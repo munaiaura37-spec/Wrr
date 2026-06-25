@@ -1,0 +1,134 @@
+USER EXPERIENCE QUESTIONNAIRE SYSTEM (LIFECYCLE FEEDBACK)
+
+Implement a scheduled in-app questionnaire system for both buyers and sellers.
+
+QUESTIONNAIRE TRIGGERS
+
+Automatically show modal based on:
+
+- After 7 days of app usage
+- After 30 days of app usage
+- After 90 days of app usage
+- After completing first purchase
+- After first sale
+- After multiple transactions
+- After account milestones
+
+QUESTIONNAIRE MODAL
+
+Show full-screen or bottom sheet modal:
+
+- Non-blocking but persistent
+- Can be dismissed and re-shown later
+- Stored state per user
+
+USER TYPES
+
+- Buyer questionnaire
+- Seller questionnaire
+- New user onboarding questionnaire
+- Returning user feedback questionnaire
+
+QUESTION TYPES
+
+Support:
+
+- Multiple choice questions
+- Rating scale (1–5 stars)
+- Yes / No questions
+- Text input answers
+- Optional comment box
+
+EXAMPLE QUESTIONS (SELLER)
+
+- How easy is it to list products?
+- Have you experienced any issues with buyers?
+- Is moderation too strict or fair?
+- What features are missing?
+- How likely are you to recommend Sellora?
+
+EXAMPLE QUESTIONS (BUYER)
+
+- How easy was it to find products?
+- Did you trust the sellers?
+- Was messaging helpful?
+- Did you encounter scams or issues?
+- What can be improved?
+
+QUESTIONNAIRE STORAGE
+
+Create Supabase tables:
+
+- user_questionnaires
+- questionnaire_responses
+- questionnaire_templates
+- questionnaire_triggers
+- questionnaire_user_state
+
+FEATURES
+
+- Dynamic question loading from backend
+- Admin can create/edit questionnaires
+- A/B testing different question sets
+- Local caching of questionnaire state
+- Prevent repeated spam prompts
+- One questionnaire per trigger cycle
+
+SMART TRIGGER SYSTEM
+
+Conditions:
+
+- App usage time
+- Number of sessions
+- Number of actions (posting, buying, messaging)
+- Account age
+- Trust score
+- Seller level
+
+RULE EXAMPLES:
+
+If user is new → show onboarding questionnaire
+If seller made 1st listing → show seller experience survey
+If buyer completed 1st purchase → show buyer trust survey
+
+NOTIFICATION INTEGRATION
+
+- Send push notification before questionnaire appears
+- Reminder if ignored
+- Snooze option (1 day / 3 days / 7 days)
+
+ANALYTICS
+
+Track:
+
+- Response rate
+- Drop-off rate
+- Average rating
+- Common complaints
+- Feature requests
+
+ADMIN DASHBOARD
+
+- Create questionnaires
+- Schedule questionnaires
+- View analytics
+- Export responses
+- Segment users (buyers/sellers/new users)
+
+UX REQUIREMENTS
+
+- Do not interrupt transactions
+- Do not show during checkout or chat
+- Respect cooldown periods
+- Show only once per trigger window
+- Lightweight and fast loading
+
+VALUE INSIGHT SYSTEM
+
+Aggregate responses into:
+
+- product improvement insights
+- trust issues detection
+- marketplace quality score
+- seller satisfaction score
+- buyer satisfaction score

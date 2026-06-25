@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sellora",
+  "description": "Marketplace platform supporting product listings, job postings, messaging, and shop management with robust secure authentication and multi-currency support powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
