@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "r8JK6V6qQcAESom9Pa2zn"
+uri = "file://Sellora_App.zip"
+type = "unspecified"
+title = "Sellora App — Complete (Trust & Safety + Questionnaire System)"
