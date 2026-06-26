@@ -24,6 +24,12 @@ A Kotlin/Android marketplace app (Sellora) with a complete platform-wide Trust &
 ```
 Sbbsb/
   app/src/main/java/com/example/
+    security/
+      SecurityConfig.kt               ← Central constants (limits, allowlists, patterns, pins)
+      ImageSecurityProcessor.kt       ← EXIF/GPS strip, magic-byte MIME, re-encode, SHA-256, dHash
+      FileSecurityValidator.kt        ← Extension/MIME/size/quota validation, XSS/SQLi sanitization
+      ApiSecurityManager.kt           ← Cert pinning, HMAC signing, nonce, HTTPS-only, rate limiter
+      TokenManager.kt                 ← JWT + refresh token rotation, EncryptedSharedPreferences
     trust/
       TrustSafetyEngine.kt              ← Main orchestrator
       models/TrustModels.kt
