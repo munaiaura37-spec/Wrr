@@ -16,7 +16,7 @@ object RetrofitClient {
     val supabaseUrl: String by lazy {
         try {
             val url = BuildConfig.SUPABASE_URL
-            if (url.isNullOrEmpty() || url == "SUPABASE_URL_PLACEHOLDER") {
+            if (url.isNullOrEmpty() || url == "https://jfwrwwyrwrxnhbyzwiqg.supabase.co") {
                 Log.e(TAG, "SUPABASE_URL is empty or default placeholder! Please register in AI Studio Secrets panel.")
                 "https://myorgxqtmnxfuhkrwxga.supabase.co" // Fallback project configured by default
             } else if (!url.endsWith("/")) {
@@ -33,7 +33,7 @@ object RetrofitClient {
     val supabaseAnonKey: String by lazy {
         try {
             val key = BuildConfig.SUPABASE_ANON_KEY
-            if (key.isNullOrEmpty() || key == "SUPABASE_ANON_KEY_PLACEHOLDER") {
+            if (key.isNullOrEmpty() || key == "SUPABASE_eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Impmd3J3d3lyd3J4bmhieXp3aXFnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0MjkyNzAsImV4cCI6MjA5ODAwNTI3MH0.gAYXSo-prNdHPoFwlfc-tolSKtIp_WKVK3AD3xRYLe4") {
                 Log.e(TAG, "SUPABASE_ANON_KEY is empty! Using provided default fallback.")
                 "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15b3JneHF0bW54ZnVoa3J3eGdhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE5NTgxODIsImV4cCI6MjA5NzUzNDE4Mn0.QntfBv367eKy-qmEUggXn_94fw1ocYtafT0o7xhPwlI"
             } else {

@@ -73,8 +73,8 @@ object SecurityConfig {
     // Update these with your actual project's certificate pins before releasing to production.
     val CERTIFICATE_PINS = mapOf(
         "*.supabase.co" to listOf(
-            "sha256/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",  // Replace with real pin
-            "sha256/BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB="   // Backup pin
+            "sha256/p51goejPCgGH+Oog/MU2k6PObcEfTrrr73jUcuWJ7w0=",  // Replace with real pin
+            "sha256/kIdp6NNEd8wsugYyyIYFsi1ylMCED3hZbSR8ZFsa/A4="   // Backup pin
         )
     )
 
